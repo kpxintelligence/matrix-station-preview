@@ -49,8 +49,8 @@ const AUDIENCE_CARDS = [
     cta: "ลองสวิตช์ AI & คำนวณสินเชื่อ",
     href: "#bento-wendy",
     visualCode: "MARKETPLACE · PROTOTYPE",
-    visualBg: "bg-[#8A6212]",
-    visualAccent: "text-white",
+    visualBg: "bg-[#162844]",
+    visualAccent: "text-[#E0B054]",
   },
 ] as const
 
@@ -63,14 +63,14 @@ export function BusinessSolutions() {
           <div className="lg:col-span-6">
             <h2 className="text-[28px] font-light leading-[1.28] tracking-[-0.02em] text-[#0C1A2F] sm:text-[36px]">
               ขับเคลื่อนธุรกิจทั้ง 3 กลุ่มเป้าหมาย{" "}
-              <span className="text-[#526074]">
+              <span className="text-[#55606e]">
                 ด้วยระบบที่ออกแบบเฉพาะงานจริง
               </span>
             </h2>
             <div className="mt-6">
               <a
                 href="#contact"
-                className="group inline-flex items-center gap-1.5 rounded-[6px] bg-[#8A6212] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#704E0D]"
+                className="group inline-flex items-center gap-1.5 rounded-[6px] bg-[#0C1A2F] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#1B2E4B]"
               >
                 ปรึกษาขอบเขตโครงการ
                 <ChevronRight
@@ -82,7 +82,7 @@ export function BusinessSolutions() {
           </div>
 
           <div className="lg:col-span-6">
-            <p className="max-w-[54ch] text-base leading-relaxed text-[#526074]">
+            <p className="max-w-[54ch] text-base leading-relaxed text-[#55606e]">
               Matrix Station ไม่ได้ขายปลีกให้คนทั่วไปโดยตรง
               แต่สร้างโครงสร้างพื้นฐานซอฟต์แวร์ให้คลินิก โครงการที่อยู่อาศัย
               และคู่ค้าธุรกิจนำไปให้บริการในชื่อแบรนด์ของตัวเอง
@@ -115,14 +115,14 @@ export function BusinessSolutions() {
                   <h3 className="text-lg font-semibold text-[#0C1A2F]">
                     {card.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#526074]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#55606e]">
                     {card.summary}
                   </p>
                   <ul className="mt-4 space-y-2 border-t border-[#E3E8EE] pt-4 text-sm text-[#0C1A2F]">
                     {card.bullets.map((b) => (
                       <li key={b} className="flex items-start gap-2">
                         <span
-                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#8A6212]"
+                          className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#B8862A]"
                           aria-hidden="true"
                         />
                         <span>{b}</span>
@@ -135,7 +135,7 @@ export function BusinessSolutions() {
               <div className="border-t border-[#E3E8EE] px-6 py-4">
                 <a
                   href={card.href}
-                  className="group inline-flex items-center gap-1 text-sm font-semibold text-[#8A6212] hover:text-[#63440A]"
+                  className="group inline-flex items-center gap-1 text-sm font-semibold text-[#0C1A2F] hover:text-[#0C1A2F]"
                 >
                   {card.cta}
                   <ChevronRight

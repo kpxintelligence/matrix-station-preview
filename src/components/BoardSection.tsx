@@ -23,12 +23,12 @@ export function BoardSection() {
       <div className="mx-auto max-w-[1180px] border-x border-t border-[#E3E8EE] px-5 py-16 sm:px-10 sm:py-22 lg:px-14">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-[620px]">
-            <p className="text-xs font-semibold text-[#8A6212]">
+            <p className="text-xs font-semibold text-[#0C1A2F]">
               คณะกรรมการบริษัท (9 ท่าน)
             </p>
             <h2 className="mt-2 text-[28px] font-light leading-[1.3] tracking-[-0.02em] text-[#0C1A2F] sm:text-[34px]">
               ผสานผู้เชี่ยวชาญ 4 สายงานหลัก{" "}
-              <span className="text-[#526074]">
+              <span className="text-[#55606e]">
                 การแพทย์ การเงิน อุตสาหกรรม และเทคโนโลยี
               </span>
             </h2>
@@ -50,8 +50,8 @@ export function BoardSection() {
                   onClick={() => setSelectedPillar(pillar)}
                   className={`rounded-[6px] px-3.5 py-1.5 text-sm font-medium transition-colors duration-150 ${
                     active
-                      ? "bg-[#8A6212] text-white"
-                      : "border border-[#E3E8EE] bg-white text-[#526074] hover:border-[#0C1A2F] hover:text-[#0C1A2F]"
+                      ? "bg-[#0C1A2F] text-white"
+                      : "border border-[#E3E8EE] bg-white text-[#55606e] hover:border-[#0C1A2F] hover:text-[#0C1A2F]"
                   }`}
                 >
                   {pillar}
@@ -80,14 +80,14 @@ export function BoardSection() {
                 className="h-[72px] w-[72px] shrink-0 rounded-[6px] border border-[#E3E8EE] object-cover"
               />
               <div className="min-w-0">
-                <p className="text-xs font-semibold text-[#8A6212]">
+                <p className="text-xs font-semibold text-[#0C1A2F]">
                   {member.roleCode} · {member.pillar}
                 </p>
                 <h3 className="mt-0.5 text-base font-semibold text-[#0C1A2F]">
                   {member.name}
                 </h3>
                 <p className="text-sm text-[#0C1A2F]">{member.roleThai}</p>
-                <p className="mt-1 text-sm leading-relaxed text-[#526074]">
+                <p className="mt-1 text-sm leading-relaxed text-[#55606e]">
                   {member.bio}
                 </p>
               </div>

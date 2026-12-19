@@ -23,7 +23,7 @@ export function Navbar() {
     <header className="sticky top-0 z-40 border-b border-[#E3E8EE] bg-white/95 backdrop-blur-sm">
       <motion.div
         style={{ scaleX }}
-        className="h-[2px] origin-left bg-[#8A6212]"
+        className="h-[2px] origin-left bg-[#B8862A]"
         aria-hidden="true"
       />
       <div className="mx-auto flex h-[72px] max-w-[1180px] items-center justify-between px-5 sm:px-8">
@@ -41,7 +41,7 @@ export function Navbar() {
               <a
                 key={item.href}
                 href={item.href}
-                className="text-sm font-medium text-[#0C1A2F] transition-colors duration-150 hover:text-[#8A6212]"
+                className="text-sm font-medium text-[#0C1A2F] transition-colors duration-150 hover:text-[#0C1A2F]"
               >
                 {item.label}
               </a>
@@ -58,7 +58,7 @@ export function Navbar() {
           </a>
           <a
             href="#contact"
-            className="group inline-flex items-center gap-1 rounded-[6px] bg-[#8A6212] px-4 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#704E0D] active:scale-[0.98]"
+            className="group inline-flex items-center gap-1 rounded-[6px] bg-[#0C1A2F] px-4 py-2 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#1B2E4B] active:scale-[0.98]"
           >
             ติดต่อฝ่ายขาย
             <ChevronRight
@@ -107,7 +107,7 @@ export function Navbar() {
             <a
               href="#contact"
               onClick={() => setOpen(false)}
-              className="flex items-center justify-center gap-1 rounded-[6px] bg-[#8A6212] px-4 py-2.5 text-sm font-medium text-white"
+              className="flex items-center justify-center gap-1 rounded-[6px] bg-[#0C1A2F] px-4 py-2.5 text-sm font-medium text-white"
             >
               ติดต่อฝ่ายขาย
               <ChevronRight className="h-4 w-4" aria-hidden="true" />

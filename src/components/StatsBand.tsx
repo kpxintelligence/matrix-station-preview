@@ -70,18 +70,18 @@ export function StatsBand() {
                   <motion.span
                     layoutId="stripe-stats-active-line"
                     transition={{ type: "spring", stiffness: 420, damping: 34 }}
-                    className="absolute inset-x-0 top-0 h-[2px] bg-[#8A6212]"
+                    className="absolute inset-x-0 top-0 h-[2px] bg-[#B8862A]"
                     aria-hidden="true"
                   />
                 )}
                 <span
                   className={`block text-[28px] font-normal tabular-nums sm:text-[32px] ${
-                    isActive ? "text-[#0C1A2F]" : "text-[#526074]"
+                    isActive ? "text-[#0C1A2F]" : "text-[#55606e]"
                   }`}
                 >
                   {item.value}
                 </span>
-                <span className="mt-2 block text-xs leading-relaxed text-[#526074] sm:text-sm">
+                <span className="mt-2 block text-xs leading-relaxed text-[#55606e] sm:text-sm">
                   {item.label}
                 </span>
               </button>

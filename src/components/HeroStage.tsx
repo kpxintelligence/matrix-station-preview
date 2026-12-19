@@ -29,7 +29,7 @@ export function HeroStage() {
             />
             <path
               d="M150 -20 C 250 115, 330 220, 425 440"
-              stroke="#E6D3A7"
+              stroke="#CBD5E1"
               strokeWidth="1.5"
             />
             <path
@@ -39,20 +39,20 @@ export function HeroStage() {
             />
             <path
               d="M235 -20 C 330 125, 400 235, 490 440"
-              stroke="#8A6212"
+              stroke="#B8862A"
               strokeOpacity="0.28"
               strokeWidth="1.5"
             />
-            <circle cx="290" cy="146" r="4" fill="#8A6212" />
+            <circle cx="290" cy="146" r="4" fill="#B8862A" />
             <circle cx="352" cy="248" r="3.5" fill="#0C1A2F" />
-            <circle cx="222" cy="86" r="3" fill="#8A6212" />
+            <circle cx="222" cy="86" r="3" fill="#B8862A" />
           </svg>
 
           <div className="relative z-10 max-w-[820px]">
             {/* Stripe-style micro-stat eyebrow */}
             <p className="text-sm font-medium text-[#0C1A2F]">
               ระบบนิเวศ B2B ของ Matrix Station:{" "}
-              <span className="font-normal tabular-nums text-[#526074]">
+              <span className="font-normal tabular-nums text-[#55606e]">
                 3 แพลตฟอร์ม · 15 โมดูลงานคลินิก · 5 หมวดตลาดกลาง
               </span>
             </p>
@@ -60,7 +60,7 @@ export function HeroStage() {
             {/* Stripe-style Two-Tone Light-Weight Display Headline (clear in 5 seconds) */}
             <h1 className="mt-6 text-[32px] font-light leading-[1.24] tracking-[-0.02em] text-[#0C1A2F] sm:text-[44px] lg:text-[48px]">
               ซอฟต์แวร์พร้อมใช้สำหรับคลินิก โครงการบ้าน-คอนโด และตลาดกลาง B2B{" "}
-              <span className="text-[#526074]">
+              <span className="text-[#55606e]">
                 ให้ธุรกิจเปิดบริการตรวจสุขภาพ ดูแลลูกบ้าน และจับคู่ซื้อขายด้วย AI
                 ในชื่อแบรนด์ของคุณเอง
               </span>
@@ -70,7 +70,7 @@ export function HeroStage() {
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a
                 href="#solutions"
-                className="group inline-flex items-center gap-1.5 rounded-[6px] bg-[#8A6212] px-5 py-3 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#704E0D] active:scale-[0.98]"
+                className="group inline-flex items-center gap-1.5 rounded-[6px] bg-[#0C1A2F] px-5 py-3 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#1B2E4B] active:scale-[0.98]"
               >
                 ดูและลองเล่น 3 แพลตฟอร์ม
                 <ChevronRight
@@ -97,10 +97,10 @@ export function HeroStage() {
                 href={item.href}
                 className="group flex flex-col justify-center px-5 py-4 transition-colors duration-150 hover:bg-[#F7F8FA]"
               >
-                <span className="text-sm font-semibold text-[#0C1A2F] transition-colors duration-150 group-hover:text-[#8A6212]">
+                <span className="text-sm font-semibold text-[#0C1A2F] transition-colors duration-150 group-hover:text-[#0C1A2F]">
                   {item.label}
                 </span>
-                <span className="mt-0.5 text-xs text-[#526074]">
+                <span className="mt-0.5 text-xs text-[#55606e]">
                   {item.detail}
                 </span>
               </a>

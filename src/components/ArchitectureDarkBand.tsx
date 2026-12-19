@@ -67,7 +67,7 @@ export function ArchitectureDarkBand() {
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
               href="#governance-rules"
-              className="group inline-flex items-center gap-1.5 rounded-[6px] bg-[#8A6212] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#704E0D]"
+              className="group inline-flex items-center gap-1.5 rounded-[6px] bg-[#0C1A2F] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#1B2E4B]"
             >
               อ่านหลักการคุ้มครองข้อมูล 5 ข้อ
               <ChevronRight
@@ -132,7 +132,7 @@ export function ArchitectureDarkBand() {
                       onClick={() => setSelectedNodeId(node.id)}
                       className={`rounded-[6px] border px-3.5 py-2 text-xs font-medium transition-colors duration-150 sm:text-sm ${
                         active
-                          ? "border-[#E0B054] bg-[#8A6212] text-white"
+                          ? "border-[#E0B054] bg-[#0C1A2F] text-white"
                           : "border-[#274166] bg-[#162844] text-[#B6C2D9] hover:border-[#E0B054] hover:text-white"
                       }`}
                     >
@@ -193,8 +193,8 @@ export function ArchitectureDarkBand() {
                   </p>
                 </div>
 
-                <div className="rounded-[6px] bg-[#8A6212] p-4 text-center md:col-span-4">
-                  <p className="text-xs font-semibold text-[#FFF7E6]">
+                <div className="rounded-[6px] border border-[#E0B054] bg-[#162844] p-4 text-center md:col-span-4">
+                  <p className="text-xs font-semibold text-[#E0B054]">
                     แกนกลางระบบนิเวศ
                   </p>
                   <p className="mt-1 text-base font-bold text-white">
