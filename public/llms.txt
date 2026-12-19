@@ -1,0 +1,28 @@
+# Matrix Station
+
+> Matrix Station (tagline: "Connecting Business. Transforming Lives.") is the parent brand of LabMatrix 360°, HealthLiving 360° and Wendy AI — B2B software platforms for clinics, residential property developers and B2B trading partners in Thailand. Matrix Station แบรนด์แม่ของ LabMatrix 360°, HealthLiving 360° และ Wendy AI เชื่อมคลินิก โครงการที่อยู่อาศัย และคู่ค้า B2B เข้าด้วยกัน
+
+Status: all platforms are under development. Wendy AI is at prototype stage, and the clinic LINE Mini App is a static demo only. Actual delivery scope and system integrations are defined in each project contract.
+
+## Website
+
+- [Matrix Station homepage](https://matrixstationth.com/): overview of the three platforms, design principles, project status and partnership contact (Thai language, single-page site)
+
+## Platforms
+
+- LabMatrix 360° (for clinics): software for managing health-check services under the clinic's own brand (white label) — test catalogue, packages and pricing, lab orders and payment. Status: under development.
+- HealthLiving 360° (for residential property developers): health services for residents under the property project's own brand. Status: under development.
+- Wendy AI (B2B marketplace): collects listings across categories and uses AI to help match buyers, sellers and business service providers. Status: prototype.
+
+## Audiences
+
+- Clinics
+- Residential property developers (houses and condominiums)
+- Businesses looking for B2B partners
+
+## Design principles
+
+- White label: screens, logo and documents appear under the clinic's or project's brand.
+- Separate data space per customer, with role-based access control.
+- Licensed professionals decide: the software does not diagnose disease or prescribe treatment; medical staff decide whether a test is appropriate.
+- Marketing data is kept separate from health data.
