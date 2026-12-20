@@ -7,7 +7,6 @@ const NAV_LINKS = [
   { href: "#solutions", label: "โซลูชันและแพลตฟอร์ม" },
   { href: "#audiences", label: "สำหรับแต่ละธุรกิจ" },
   { href: "#architecture", label: "โครงสร้างและ PDPA" },
-  { href: "#board", label: "คณะกรรมการ" },
 ] as const
 
 export function Navbar() {

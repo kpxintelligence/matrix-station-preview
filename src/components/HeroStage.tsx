@@ -59,7 +59,7 @@ export function HeroStage() {
 
             {/* Stripe-style Two-Tone Light-Weight Display Headline (clear in 5 seconds) */}
             <h1 className="mt-6 text-[32px] font-light leading-[1.24] tracking-[-0.02em] text-[#0C1A2F] sm:text-[44px] lg:text-[48px]">
-              ซอฟต์แวร์พร้อมใช้สำหรับคลินิก โครงการบ้าน-คอนโด และตลาดกลาง B2B{" "}
+              เรากำลังพัฒนาซอฟต์แวร์สำหรับคลินิก โครงการบ้าน-คอนโด และตลาดกลาง B2B{" "}
               <span className="text-[#55606e]">
                 ให้ธุรกิจเปิดบริการตรวจสุขภาพ ดูแลลูกบ้าน และจับคู่ซื้อขายด้วย AI
                 ในชื่อแบรนด์ของคุณเอง
