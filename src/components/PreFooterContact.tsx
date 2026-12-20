@@ -337,8 +337,8 @@ export function PreFooterContact() {
               <p className="text-sm font-semibold text-[#0C1A2F]">บริษัท</p>
               <ul className="mt-4 space-y-2.5 text-sm">
                 <li>
-                  <a href="#board" className="hover:text-[#0C1A2F]">
-                    คณะกรรมการ 9 ท่าน
+                  <a href="#solutions" className="hover:text-[#0C1A2F]">
+                    แพลตฟอร์มของ Matrix Station
                   </a>
                 </li>
                 <li>

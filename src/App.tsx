@@ -6,7 +6,6 @@ import { BentoSolutions } from "@/components/BentoSolutions"
 import { StatsBand } from "@/components/StatsBand"
 import { BusinessSolutions } from "@/components/BusinessSolutions"
 import { ArchitectureDarkBand } from "@/components/ArchitectureDarkBand"
-import { BoardSection } from "@/components/BoardSection"
 import { PreFooterContact } from "@/components/PreFooterContact"
 
 export function App() {
@@ -28,7 +27,6 @@ export function App() {
           <StatsBand />
           <BusinessSolutions />
           <ArchitectureDarkBand />
-          <BoardSection />
           <PreFooterContact />
         </main>
 
