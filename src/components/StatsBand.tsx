@@ -42,7 +42,7 @@ export function StatsBand() {
       <div className="mx-auto max-w-[1180px] border-x border-t border-[#E3E8EE]">
         {/* Monumental Centered Stripe Statement */}
         <div className="px-5 py-16 text-center sm:px-10 sm:py-24">
-          <h2 className="mx-auto max-w-[780px] text-[32px] font-light leading-[1.24] tracking-[-0.02em] text-[#0C1A2F] sm:text-[46px] lg:text-[52px]">
+          <h2 className="mx-auto max-w-[780px] text-[32px] font-normal leading-[1.24] tracking-[-0.02em] text-[#0C1A2F] sm:text-[46px] lg:text-[52px]">
             เทคโนโลยีที่เรากำลังพัฒนา
             <br className="hidden sm:inline" /> สำหรับธุรกิจสุขภาพและอสังหาฯ ไทย
           </h2>
@@ -75,12 +75,12 @@ export function StatsBand() {
                 )}
                 <span
                   className={`block text-[28px] font-normal tabular-nums sm:text-[32px] ${
-                    isActive ? "text-[#0C1A2F]" : "text-[#55606e]"
+                    isActive ? "text-[#0C1A2F]" : "text-[#394E67]"
                   }`}
                 >
                   {item.value}
                 </span>
-                <span className="mt-2 block text-xs leading-relaxed text-[#55606e] sm:text-sm">
+                <span className="mt-2 block text-xs leading-relaxed text-[#394E67] sm:text-sm">
                   {item.label}
                 </span>
               </button>

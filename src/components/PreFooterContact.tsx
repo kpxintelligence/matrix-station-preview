@@ -65,13 +65,13 @@ export function PreFooterContact() {
         <div className="mx-auto max-w-[1180px] border-x border-t border-[#E3E8EE] px-5 py-16 sm:px-10 sm:py-22 lg:px-14">
           <div className="grid gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <h2 className="text-[28px] font-light leading-[1.3] tracking-[-0.02em] text-[#0C1A2F] sm:text-[34px]">
+              <h2 className="text-[28px] font-normal leading-[1.3] tracking-[-0.02em] text-[#0C1A2F] sm:text-[34px]">
                 พร้อมเริ่มคุยกับทีม Matrix Station แล้วหรือยัง?{" "}
-                <span className="text-[#55606e]">
+                <span className="text-[#394E67]">
                   ติดต่อเราเพื่อออกแบบขอบเขตแพลตฟอร์มที่เหมาะกับองค์กรของคุณ
                 </span>
               </h2>
-              <p className="mt-4 max-w-[52ch] text-sm leading-relaxed text-[#55606e]">
+              <p className="mt-4 max-w-[52ch] text-sm leading-relaxed text-[#394E67]">
                 สำหรับคลินิก ผู้พัฒนาโครงการที่อยู่อาศัย และคู่ค้า B2B
                 กรุณาไม่กรอกข้อมูลสุขภาพหรือข้อมูลผู้ป่วยในแบบฟอร์มนี้
               </p>
@@ -81,19 +81,19 @@ export function PreFooterContact() {
                   <dt className="font-semibold text-[#0C1A2F]">
                     ชื่อนิติบุคคลและเลขทะเบียน
                   </dt>
-                  <dd className="mt-0.5 text-[#55606e]">[ต้องถามเจ้าของ]</dd>
+                  <dd className="mt-0.5 text-[#394E67]">[ต้องถามเจ้าของ]</dd>
                 </div>
                 <div>
                   <dt className="font-semibold text-[#0C1A2F]">
                     อีเมล / โทรศัพท์ / LINE OA ทางการ
                   </dt>
-                  <dd className="mt-0.5 text-[#55606e]">[ต้องถามเจ้าของ]</dd>
+                  <dd className="mt-0.5 text-[#394E67]">[ต้องถามเจ้าของ]</dd>
                 </div>
                 <div>
                   <dt className="font-semibold text-[#0C1A2F]">
                     ปลายทางรับแบบฟอร์ม
                   </dt>
-                  <dd className="mt-0.5 text-[#55606e]">
+                  <dd className="mt-0.5 text-[#394E67]">
                     โหมดทดสอบบนเครื่อง (พร้อมเชื่อม PHP / Webhook บน Hostinger
                     เมื่อ CEO อนุมัติ)
                   </dd>
@@ -129,7 +129,7 @@ export function PreFooterContact() {
                       คู่ค้า / พันธมิตร B2B (Wendy AI & Ecosystem)
                     </option>
                   </select>
-                  <p className="mt-1.5 text-xs text-[#55606e]">
+                  <p className="mt-1.5 text-xs text-[#394E67]">
                     {ORG_HINTS[orgType]}
                   </p>
                 </div>
@@ -147,7 +147,7 @@ export function PreFooterContact() {
                       type="text"
                       placeholder="เช่น คลินิกตัวอย่าง จำกัด"
                       {...register("organizationName")}
-                      className="mt-1.5 block w-full rounded-[6px] border border-[#D5DCE6] bg-white px-3.5 py-2.5 text-sm text-[#0C1A2F] placeholder:text-[#55606e]"
+                      className="mt-1.5 block w-full rounded-[6px] border border-[#D5DCE6] bg-white px-3.5 py-2.5 text-sm text-[#0C1A2F] placeholder:text-[#394E67]"
                     />
                     {errors.organizationName && (
                       <p className="mt-1 text-xs text-[#B91C1C]">
@@ -168,7 +168,7 @@ export function PreFooterContact() {
                       type="text"
                       placeholder="ชื่อ-นามสกุลผู้ประสานงาน"
                       {...register("contactName")}
-                      className="mt-1.5 block w-full rounded-[6px] border border-[#D5DCE6] bg-white px-3.5 py-2.5 text-sm text-[#0C1A2F] placeholder:text-[#55606e]"
+                      className="mt-1.5 block w-full rounded-[6px] border border-[#D5DCE6] bg-white px-3.5 py-2.5 text-sm text-[#0C1A2F] placeholder:text-[#394E67]"
                     />
                     {errors.contactName && (
                       <p className="mt-1 text-xs text-[#B91C1C]">
@@ -190,7 +190,7 @@ export function PreFooterContact() {
                     type="text"
                     placeholder="name@company.co.th หรือ 02-xxx-xxxx"
                     {...register("contactChannel")}
-                    className="mt-1.5 block w-full rounded-[6px] border border-[#D5DCE6] bg-white px-3.5 py-2.5 text-sm text-[#0C1A2F] placeholder:text-[#55606e]"
+                    className="mt-1.5 block w-full rounded-[6px] border border-[#D5DCE6] bg-white px-3.5 py-2.5 text-sm text-[#0C1A2F] placeholder:text-[#394E67]"
                   />
                   {errors.contactChannel && (
                     <p className="mt-1 text-xs text-[#B91C1C]">
@@ -211,7 +211,7 @@ export function PreFooterContact() {
                     rows={3}
                     placeholder="ระบุขอบเขตความร่วมมือ จำนวนสาขาหรือโครงการที่สนใจ..."
                     {...register("message")}
-                    className="mt-1.5 block w-full rounded-[6px] border border-[#D5DCE6] bg-white px-3.5 py-2.5 text-sm text-[#0C1A2F] placeholder:text-[#55606e]"
+                    className="mt-1.5 block w-full rounded-[6px] border border-[#D5DCE6] bg-white px-3.5 py-2.5 text-sm text-[#0C1A2F] placeholder:text-[#394E67]"
                   />
                   {errors.message && (
                     <p className="mt-1 text-xs text-[#B91C1C]">
@@ -221,7 +221,7 @@ export function PreFooterContact() {
                 </div>
 
                 <div>
-                  <label className="flex items-start gap-2.5 text-xs leading-relaxed text-[#55606e]">
+                  <label className="flex items-start gap-2.5 text-xs leading-relaxed text-[#394E67]">
                     <input
                       type="checkbox"
                       {...register("pdpaAccepted")}
@@ -258,7 +258,7 @@ export function PreFooterContact() {
       </section>
 
       {/* Stripe Architectural Multi-Column Footer */}
-      <footer className="bg-white text-[#55606e]">
+      <footer className="bg-white text-[#394E67]">
         <div className="mx-auto max-w-[1180px] border-x border-t border-[#E3E8EE]">
           <div className="grid gap-8 px-5 py-12 sm:grid-cols-2 sm:px-10 lg:grid-cols-4 lg:divide-x lg:divide-[#E3E8EE] lg:px-0 lg:py-0">
             <div className="lg:p-10">
@@ -346,7 +346,7 @@ export function PreFooterContact() {
                     ติดต่อความร่วมมือ B2B
                   </a>
                 </li>
-                <li className="pt-2 text-xs text-[#55606e]">
+                <li className="pt-2 text-xs text-[#394E67]">
                   Connecting Business. Transforming{"\u00A0"}Lives.
                 </li>
               </ul>

@@ -52,15 +52,15 @@ export function HeroStage() {
             {/* Stripe-style micro-stat eyebrow */}
             <p className="text-sm font-medium text-[#0C1A2F]">
               ระบบนิเวศ B2B ของ Matrix Station:{" "}
-              <span className="font-normal tabular-nums text-[#55606e]">
+              <span className="font-normal tabular-nums text-[#394E67]">
                 3 แพลตฟอร์ม · 15 โมดูลงานคลินิก · 5 หมวดตลาดกลาง
               </span>
             </p>
 
             {/* Stripe-style Two-Tone Light-Weight Display Headline (clear in 5 seconds) */}
-            <h1 className="mt-6 text-[32px] font-light leading-[1.24] tracking-[-0.02em] text-[#0C1A2F] sm:text-[44px] lg:text-[48px]">
+            <h1 className="mt-6 text-[32px] font-normal leading-[1.24] tracking-[-0.02em] text-[#0C1A2F] sm:text-[44px] lg:text-[48px]">
               เรากำลังพัฒนาซอฟต์แวร์สำหรับคลินิก โครงการบ้าน-คอนโด และตลาดกลาง B2B{" "}
-              <span className="text-[#55606e]">
+              <span className="text-[#394E67]">
                 ให้ธุรกิจเปิดบริการตรวจสุขภาพ ดูแลลูกบ้าน และจับคู่ซื้อขายด้วย AI
                 ในชื่อแบรนด์ของคุณเอง
               </span>
@@ -100,7 +100,7 @@ export function HeroStage() {
                 <span className="text-sm font-semibold text-[#0C1A2F] transition-colors duration-150 group-hover:text-[#0C1A2F]">
                   {item.label}
                 </span>
-                <span className="mt-0.5 text-xs text-[#55606e]">
+                <span className="mt-0.5 text-xs text-[#394E67]">
                   {item.detail}
                 </span>
               </a>
