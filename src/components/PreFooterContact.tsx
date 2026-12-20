@@ -360,11 +360,7 @@ export function PreFooterContact() {
                 <Globe className="h-3.5 w-3.5" aria-hidden="true" />
                 ไทย (ไทย)
               </span>
-              <span>ต้นแบบหน้าเว็บสำหรับตรวจภายใน</span>
             </div>
-            <p>
-              เนื้อหาด้านสุขภาพและ PDPA รอตรวจทานโดย General Counsel ก่อนขึ้นออนไลน์
-            </p>
           </div>
         </div>
       </footer>
