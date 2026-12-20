@@ -154,14 +154,14 @@ export function BentoSolutions() {
       <div className="mx-auto max-w-[1180px] border-x border-[#E3E8EE]">
         {/* Stripe-style Two-Tone Section Header */}
         <div className="px-5 pb-10 pt-14 sm:px-10 sm:pt-20 lg:px-14">
-          <h2 className="max-w-[760px] text-[28px] font-light leading-[1.3] tracking-[-0.02em] text-[#0C1A2F] sm:text-[34px]">
+          <h2 className="max-w-[760px] text-[28px] font-normal leading-[1.3] tracking-[-0.02em] text-[#0C1A2F] sm:text-[34px]">
             โซลูชันที่ยืดหยุ่นสำหรับทุกโมเดลธุรกิจ{" "}
-            <span className="text-[#55606e]">
+            <span className="text-[#394E67]">
               Matrix Station พัฒนา 3 แพลตฟอร์ม B2B
               ที่เลือกเปิดใช้งานแยกเฉพาะส่วนหรือเชื่อมทำงานร่วมกันได้ในชื่อแบรนด์ของคุณ
             </span>
           </h2>
-          <p className="mt-4 text-sm text-[#55606e]">
+          <p className="mt-4 text-sm text-[#394E67]">
             สถานะปัจจุบัน: LabMatrix 360° และ HealthLiving 360° อยู่ระหว่างพัฒนา
             · Wendy AI อยู่ในขั้นต้นแบบ · ตัวอย่างด้านล่างกดทดลองใช้งานได้ทันที
           </p>
@@ -218,7 +218,7 @@ export function BentoSolutions() {
                           <p className="mt-0.5 text-sm font-semibold text-[#0C1A2F]">
                             {s.title}
                           </p>
-                          <p className="mt-0.5 text-xs text-[#55606e]">
+                          <p className="mt-0.5 text-xs text-[#394E67]">
                             {s.detail}
                           </p>
                         </li>
@@ -234,16 +234,16 @@ export function BentoSolutions() {
               <div className="grid divide-y divide-[#E3E8EE] md:grid-cols-12 md:divide-x md:divide-y-0">
                 {/* Mobile LINE Mini App Frame */}
                 <div className="md:col-span-7">
-                  <div className="flex items-center justify-between bg-[#0C1A2F] px-4 py-3 text-white">
+                  <div className="flex items-center justify-between bg-[#EAF4FF] px-4 py-3 text-[#0C1A2F]">
                     <div>
-                      <p className="text-sm font-semibold text-white">
+                      <p className="text-sm font-semibold text-[#0C1A2F]">
                         หน้าร้าน LINE ของคลินิก (Static Demo)
                       </p>
-                      <p className="text-xs text-[#B6C2D9]">
+                      <p className="text-xs text-[#324C68]">
                         กดสลับแท็บและเพิ่มรายการตรวจได้จริง
                       </p>
                     </div>
-                    <span className="inline-flex items-center gap-1 rounded-[5px] bg-[#162844] px-2.5 py-1 text-xs font-semibold tabular-nums text-[#E0B054]">
+                    <span className="inline-flex items-center gap-1 rounded-[5px] bg-white px-2.5 py-1 text-xs font-semibold tabular-nums text-[#79520B]">
                       <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
                       {cartIds.length}
                     </span>
@@ -273,7 +273,7 @@ export function BentoSolutions() {
                             className={`rounded-[5px] py-1.5 text-xs font-semibold transition-colors duration-150 sm:text-sm ${
                               active
                                 ? "bg-white text-[#0C1A2F]"
-                                : "text-[#55606e] hover:text-[#0C1A2F]"
+                                : "text-[#394E67] hover:text-[#0C1A2F]"
                             }`}
                           >
                             {t.label}
@@ -304,7 +304,7 @@ export function BentoSolutions() {
                                     <p className="text-sm font-medium text-[#0C1A2F]">
                                       {item.name}
                                     </p>
-                                    <p className="text-xs text-[#55606e]">
+                                    <p className="text-xs text-[#394E67]">
                                       {item.category} · สอบถามราคาที่คลินิก
                                     </p>
                                   </div>
@@ -363,7 +363,7 @@ export function BentoSolutions() {
                                     className={`rounded-[6px] px-2.5 py-1 text-xs font-medium ${
                                       ageGroup === age
                                         ? "bg-[#0C1A2F] text-white"
-                                        : "bg-[#F7F8FA] text-[#55606e]"
+                                        : "bg-[#F7F8FA] text-[#394E67]"
                                     }`}
                                   >
                                     {age}
@@ -384,7 +384,7 @@ export function BentoSolutions() {
                                     className={`rounded-[6px] px-2.5 py-1 text-xs font-medium ${
                                       goal === g
                                         ? "bg-[#0C1A2F] text-white"
-                                        : "bg-[#F7F8FA] text-[#55606e]"
+                                        : "bg-[#F7F8FA] text-[#394E67]"
                                     }`}
                                   >
                                     {g}
@@ -430,7 +430,7 @@ export function BentoSolutions() {
                             className="py-2"
                           >
                             {cartIds.length === 0 ? (
-                              <p className="py-8 text-center text-sm text-[#55606e]">
+                              <p className="py-8 text-center text-sm text-[#394E67]">
                                 ยังไม่มีรายการในตะกร้าจำลอง
                               </p>
                             ) : (
@@ -452,7 +452,7 @@ export function BentoSolutions() {
                                         type="button"
                                         onClick={() => toggleCart(id)}
                                         aria-label={`ลบ ${item.name}`}
-                                        className="inline-flex h-7 w-7 items-center justify-center rounded text-[#55606e] hover:bg-[#F7F8FA] hover:text-[#0C1A2F]"
+                                        className="inline-flex h-7 w-7 items-center justify-center rounded text-[#394E67] hover:bg-[#F7F8FA] hover:text-[#0C1A2F]"
                                       >
                                         <Trash2 className="h-4 w-4" />
                                       </button>
@@ -471,7 +471,7 @@ export function BentoSolutions() {
                 {/* Side Clinic Order & Medical Governance Summary */}
                 <div className="flex flex-col justify-between bg-[#F7F8FA] p-5 md:col-span-5">
                   <div>
-                    <p className="text-xs font-semibold text-[#55606e]">
+                    <p className="text-xs font-semibold text-[#394E67]">
                       ฝั่งหลังบ้านคลินิก (ขอบเขต Rev.04)
                     </p>
                     <p className="mt-1 text-base font-semibold text-[#0C1A2F]">
@@ -479,19 +479,19 @@ export function BentoSolutions() {
                     </p>
                     <dl className="mt-4 divide-y divide-[#E3E8EE] border-y border-[#E3E8EE] text-sm">
                       <div className="flex items-center justify-between py-2.5">
-                        <dt className="text-[#55606e]">รายการที่เลือกในตัวอย่าง</dt>
+                        <dt className="text-[#394E67]">รายการที่เลือกในตัวอย่าง</dt>
                         <dd className="font-semibold tabular-nums text-[#0C1A2F]">
                           {cartIds.length} ชุด
                         </dd>
                       </div>
                       <div className="flex items-center justify-between py-2.5">
-                        <dt className="text-[#55606e]">แบรนด์ที่ผู้รับบริการเห็น</dt>
+                        <dt className="text-[#394E67]">แบรนด์ที่ผู้รับบริการเห็น</dt>
                         <dd className="font-semibold text-[#0C1A2F]">
                           White Label
                         </dd>
                       </div>
                       <div className="flex items-center justify-between py-2.5">
-                        <dt className="text-[#55606e]">ผู้พิจารณาความเหมาะสม</dt>
+                        <dt className="text-[#394E67]">ผู้พิจารณาความเหมาะสม</dt>
                         <dd className="font-semibold text-[#0C1A2F]">
                           บุคลากรแพทย์
                         </dd>
@@ -503,7 +503,7 @@ export function BentoSolutions() {
                     <p className="text-xs font-semibold text-[#0C1A2F]">
                       ข้อจำกัดของภาพแนวคิด Static Demo
                     </p>
-                    <ul className="mt-1.5 space-y-1 text-xs text-[#55606e]">
+                    <ul className="mt-1.5 space-y-1 text-xs text-[#394E67]">
                       {LINE_DEMO_LIMITS.map((lim) => (
                         <li key={lim}>· {lim}</li>
                       ))}
@@ -561,7 +561,7 @@ export function BentoSolutions() {
                       className={`rounded-[5px] py-2 text-xs font-semibold tabular-nums transition-colors duration-150 ${
                         active
                           ? "bg-[#0C1A2F] text-white"
-                          : "text-[#55606e] hover:text-[#0C1A2F]"
+                          : "text-[#394E67] hover:text-[#0C1A2F]"
                       }`}
                     >
                       {tier.tier}
@@ -578,13 +578,13 @@ export function BentoSolutions() {
                 <p className="mt-1 text-2xl font-normal tabular-nums text-[#0C1A2F]">
                   {activeTier.detail}
                 </p>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#55606e]">
+                <p className="mt-1.5 text-sm leading-relaxed text-[#394E67]">
                   {activeTier.focus}
                 </p>
 
                 {/* Crisp Stripe-style vertical bar chart (pure flat brand gold bars) */}
                 <div className="mt-5 border-t border-[#E3E8EE] pt-4">
-                  <div className="flex items-baseline justify-between text-xs text-[#55606e]">
+                  <div className="flex items-baseline justify-between text-xs text-[#394E67]">
                     <span>ขอบเขตโมดูลตามแคตตาล็อก</span>
                     <span className="font-semibold tabular-nums text-[#0C1A2F]">
                       15 โมดูล
@@ -604,7 +604,7 @@ export function BentoSolutions() {
                       />
                     ))}
                   </div>
-                  <div className="mt-3 flex items-center justify-between text-xs text-[#55606e]">
+                  <div className="mt-3 flex items-center justify-between text-xs text-[#394E67]">
                     <span>จับคู่ & แพ็กเกจ (5)</span>
                     <span>แล็บ (5)</span>
                     <span>การเงิน (5)</span>
@@ -643,7 +643,7 @@ export function BentoSolutions() {
                       ขอบเขต 15 โมดูลของ LabMatrix 360° ({filteredModules.length}{" "}
                       รายการ)
                     </h3>
-                    <p className="text-sm text-[#55606e]">
+                    <p className="text-sm text-[#394E67]">
                       เรียบเรียงจากแคตตาล็อก Rev.04 · ขอบเขตส่งมอบจริงกำหนดในสัญญาโครงการ
                     </p>
                   </div>
@@ -663,7 +663,7 @@ export function BentoSolutions() {
                         className={`rounded-[6px] px-3 py-1.5 text-xs font-semibold transition-colors duration-150 ${
                           moduleFilter === f.id
                             ? "bg-[#0C1A2F] text-white"
-                            : "border border-[#D5DCE6] bg-white text-[#55606e] hover:text-[#0C1A2F]"
+                            : "border border-[#D5DCE6] bg-white text-[#394E67] hover:text-[#0C1A2F]"
                         }`}
                       >
                         {f.label}
@@ -681,7 +681,7 @@ export function BentoSolutions() {
                       <p className="text-xs font-semibold tabular-nums text-[#0C1A2F]">
                         {mod.no} · {mod.name}
                       </p>
-                      <p className="mt-1 text-sm text-[#55606e]">{mod.note}</p>
+                      <p className="mt-1 text-sm text-[#394E67]">{mod.note}</p>
                     </div>
                   ))}
                 </div>
@@ -705,7 +705,7 @@ export function BentoSolutions() {
 
             <div className="mt-6 overflow-hidden rounded-lg border border-[#E3E8EE] bg-white">
               <div className="flex items-center justify-between gap-2 border-b border-[#E3E8EE] bg-[#F7F8FA] px-4 py-3">
-                <span className="text-xs font-medium text-[#55606e]">
+                <span className="text-xs font-medium text-[#394E67]">
                   ตัวอย่างประกาศสมมติ
                 </span>
                 <button
@@ -734,13 +734,13 @@ export function BentoSolutions() {
 
               <dl className="divide-y divide-[#E3E8EE] px-4 py-1 text-sm">
                 <div className="py-2.5">
-                  <dt className="text-xs text-[#55606e]">ทรัพย์สิน (สมมติ)</dt>
+                  <dt className="text-xs text-[#394E67]">ทรัพย์สิน (สมมติ)</dt>
                   <dd className="mt-0.5 font-medium text-[#0C1A2F]">
                     โกดังและสำนักงาน โซนอุตสาหกรรมภาคตะวันออก
                   </dd>
                 </div>
                 <div className="py-2.5">
-                  <dt className="text-xs text-[#55606e]">บ้านเลขที่ / โฉนด</dt>
+                  <dt className="text-xs text-[#394E67]">บ้านเลขที่ / โฉนด</dt>
                   <dd className="mt-0.5">
                     {redacted ? (
                       <span className="inline-block rounded bg-[#F0F3F7] px-2 py-0.5 text-xs font-semibold text-[#0C1A2F]">
@@ -754,7 +754,7 @@ export function BentoSolutions() {
                   </dd>
                 </div>
                 <div className="py-2.5">
-                  <dt className="text-xs text-[#55606e]">ช่องทางติดต่อเจ้าของ</dt>
+                  <dt className="text-xs text-[#394E67]">ช่องทางติดต่อเจ้าของ</dt>
                   <dd className="mt-0.5">
                     {redacted ? (
                       <span className="inline-block rounded bg-[#F0F3F7] px-2 py-0.5 text-xs font-semibold text-[#0C1A2F]">
@@ -768,8 +768,8 @@ export function BentoSolutions() {
                   </dd>
                 </div>
                 <div className="py-2.5">
-                  <dt className="text-xs text-[#55606e]">ภาพประกอบ</dt>
-                  <dd className="mt-0.5 text-xs text-[#55606e]">
+                  <dt className="text-xs text-[#394E67]">ภาพประกอบ</dt>
+                  <dd className="mt-0.5 text-xs text-[#394E67]">
                     {redacted
                       ? "ใช้ภาพเสมือนแทนภาพจริงก่อนคัดกรอง"
                       : "ภาพถ่ายต้นฉบับที่ยังมีป้ายและเลขที่ทรัพย์"}
@@ -795,19 +795,19 @@ export function BentoSolutions() {
 
             <div className="mt-6 overflow-hidden rounded-lg border border-[#E3E8EE] bg-white">
               {/* Flat White-Label Family Pass (Zero gradient, crisp Stripe Issuing card cadence) */}
-              <div className="bg-[#0C1A2F] p-4 text-white">
+              <div className="bg-[#EAF4FF] p-4 text-[#0C1A2F]">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-semibold text-[#E0B054]">
+                  <span className="text-xs font-semibold text-[#79520B]">
                     White Label · สมาชิกครอบครัว
                   </span>
-                  <span className="text-xs font-medium text-[#B6C2D9]">
+                  <span className="text-xs font-medium text-[#324C68]">
                     Multi-Property
                   </span>
                 </div>
-                <p className="mt-4 text-base font-semibold text-white">
+                <p className="mt-4 text-base font-semibold text-[#0C1A2F]">
                   HealthLiving 360° Pass
                 </p>
-                <p className="mt-1 text-xs text-[#B6C2D9]">
+                <p className="mt-1 text-xs text-[#324C68]">
                   แยกข้อมูลรายโครงการ · ทีมเก็บตัวอย่างเคลื่อนที่ (Mobile Lab)
                 </p>
               </div>
@@ -830,7 +830,7 @@ export function BentoSolutions() {
                       className={`rounded-[5px] px-1.5 py-1.5 text-xs font-semibold transition-colors duration-150 ${
                         active
                           ? "bg-[#0C1A2F] text-white"
-                          : "text-[#55606e] hover:text-[#0C1A2F]"
+                          : "text-[#394E67] hover:text-[#0C1A2F]"
                       }`}
                     >
                       {svc.name}
@@ -846,7 +846,7 @@ export function BentoSolutions() {
                 <p className="mt-1 font-medium text-[#0C1A2F]">
                   {activeService.residentStep}
                 </p>
-                <p className="mt-1.5 text-xs text-[#55606e]">
+                <p className="mt-1.5 text-xs text-[#394E67]">
                   ฝั่งโครงการ: {activeService.operatorStep}
                 </p>
               </div>
@@ -915,7 +915,7 @@ export function BentoSolutions() {
                 </div>
 
                 <div className="border-t border-[#E3E8EE] pt-3">
-                  <div className="flex justify-between text-xs text-[#55606e]">
+                  <div className="flex justify-between text-xs text-[#394E67]">
                     <span>เงินต้น {principalShare}%</span>
                     <span>ดอกเบี้ย {100 - principalShare}%</span>
                   </div>
@@ -935,19 +935,19 @@ export function BentoSolutions() {
                 </div>
 
                 <div className="border-t border-[#E3E8EE] pt-3">
-                  <p className="text-xs text-[#55606e]">
+                  <p className="text-xs text-[#394E67]">
                     ค่างวดประมาณการ (ดอกเบี้ยสมมติ {annualRate}%/ปี)
                   </p>
                   <p className="mt-0.5 text-2xl font-normal tabular-nums text-[#0C1A2F]">
                     {monthly.toLocaleString("th-TH")}{" "}
-                    <span className="text-xs font-medium text-[#55606e]">
+                    <span className="text-xs font-medium text-[#394E67]">
                       บาท / เดือน
                     </span>
                   </p>
                 </div>
               </div>
 
-              <p className="border-t border-[#E3E8EE] bg-[#F7F8FA] px-4 py-3 text-xs leading-relaxed text-[#55606e]">
+              <p className="border-t border-[#E3E8EE] bg-[#F7F8FA] px-4 py-3 text-xs leading-relaxed text-[#394E67]">
                 ครอบคลุม 5 หมวด:{" "}
                 {WENDY_CATEGORIES.slice(0, 3).join(" · ")} และอีก 2 หมวดธุรกิจ
               </p>
@@ -965,9 +965,9 @@ export function BentoSolutions() {
               <p className="text-xs font-semibold text-[#0C1A2F]">
                 แนวคิด “การคูณ (×)” ของ Matrix Station
               </p>
-              <h3 className="mt-2 text-[24px] font-light leading-snug text-[#0C1A2F] sm:text-[28px]">
+              <h3 className="mt-2 text-[24px] font-normal leading-snug text-[#0C1A2F] sm:text-[28px]">
                 เชื่อมทั้ง 3 แพลตฟอร์มตามช่วงเวลาของลูกค้า{" "}
-                <span className="text-[#55606e]">
+                <span className="text-[#394E67]">
                   ตั้งแต่ก่อนซื้อทรัพย์จนถึงการดูแลสุขภาพระยะยาว
                 </span>
               </h3>
@@ -996,7 +996,7 @@ export function BentoSolutions() {
                       <div>
                         <span
                           className={`text-xs font-semibold ${
-                            active ? "text-[#0C1A2F]" : "text-[#55606e]"
+                            active ? "text-[#0C1A2F]" : "text-[#394E67]"
                           }`}
                         >
                           {stage.stage}
@@ -1004,13 +1004,13 @@ export function BentoSolutions() {
                         <p className="text-sm font-semibold text-[#0C1A2F]">
                           {stage.name}
                         </p>
-                        <p className="mt-0.5 text-xs text-[#55606e]">
+                        <p className="mt-0.5 text-xs text-[#394E67]">
                           {stage.short}
                         </p>
                       </div>
                       <ChevronRight
                         className={`mt-1 h-4 w-4 shrink-0 ${
-                          active ? "text-[#0C1A2F]" : "text-[#55606e]"
+                          active ? "text-[#0C1A2F]" : "text-[#394E67]"
                         }`}
                         aria-hidden="true"
                       />
@@ -1029,7 +1029,7 @@ export function BentoSolutions() {
                     <span className="h-2.5 w-2.5 rounded-full bg-[#D5DCE6]" />
                     <span className="h-2.5 w-2.5 rounded-full bg-[#D5DCE6]" />
                   </div>
-                  <span className="text-xs font-medium text-[#55606e]">
+                  <span className="text-xs font-medium text-[#394E67]">
                     ecosystem.matrixstation.local
                   </span>
                   <div className="inline-flex rounded-[5px] border border-[#E3E8EE] bg-white p-0.5 text-xs">
@@ -1039,7 +1039,7 @@ export function BentoSolutions() {
                       className={`rounded-[4px] px-2 py-0.5 font-medium ${
                         perspective === "business"
                           ? "bg-[#0C1A2F] text-white"
-                          : "text-[#55606e]"
+                          : "text-[#394E67]"
                       }`}
                     >
                       มุมมององค์กร
@@ -1050,7 +1050,7 @@ export function BentoSolutions() {
                       className={`rounded-[4px] px-2 py-0.5 font-medium ${
                         perspective === "customer"
                           ? "bg-[#0C1A2F] text-white"
-                          : "text-[#55606e]"
+                          : "text-[#394E67]"
                       }`}
                     >
                       มุมมองผู้รับบริการ
@@ -1068,7 +1068,7 @@ export function BentoSolutions() {
                       {activeStage.statusNote}
                     </span>
                   </div>
-                  <p className="mt-2 text-sm leading-relaxed text-[#55606e]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#394E67]">
                     {perspective === "business"
                       ? activeStage.businessView
                       : activeStage.customerView}
@@ -1094,7 +1094,7 @@ export function BentoSolutions() {
                         className={`rounded-[5px] px-2.5 py-1 text-xs font-semibold ${
                           workflowTrack === "clinic"
                             ? "bg-[#0C1A2F] text-white"
-                            : "bg-[#F7F8FA] text-[#55606e]"
+                            : "bg-[#F7F8FA] text-[#394E67]"
                         }`}
                       >
                         สำหรับคลินิก
@@ -1107,7 +1107,7 @@ export function BentoSolutions() {
                         className={`rounded-[5px] px-2.5 py-1 text-xs font-semibold ${
                           workflowTrack === "property"
                             ? "bg-[#0C1A2F] text-white"
-                            : "bg-[#F7F8FA] text-[#55606e]"
+                            : "bg-[#F7F8FA] text-[#394E67]"
                         }`}
                       >
                         สำหรับโครงการ
@@ -1127,7 +1127,7 @@ export function BentoSolutions() {
                         <span className="font-medium text-[#0C1A2F] sm:col-span-5">
                           {row.title}
                         </span>
-                        <span className="text-xs text-[#55606e] sm:col-span-5">
+                        <span className="text-xs text-[#394E67] sm:col-span-5">
                           {row.detail}
                         </span>
                       </li>

@@ -61,9 +61,9 @@ export function BusinessSolutions() {
         {/* Stripe 2-column split header ("ขับเคลื่อนธุรกิจทุกขนาด") */}
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-6">
-            <h2 className="text-[28px] font-light leading-[1.28] tracking-[-0.02em] text-[#0C1A2F] sm:text-[36px]">
+            <h2 className="text-[28px] font-normal leading-[1.28] tracking-[-0.02em] text-[#0C1A2F] sm:text-[36px]">
               ขับเคลื่อนธุรกิจทั้ง 3 กลุ่มเป้าหมาย{" "}
-              <span className="text-[#55606e]">
+              <span className="text-[#394E67]">
                 ด้วยระบบที่ออกแบบเฉพาะงานจริง
               </span>
             </h2>
@@ -82,7 +82,7 @@ export function BusinessSolutions() {
           </div>
 
           <div className="lg:col-span-6">
-            <p className="max-w-[54ch] text-base leading-relaxed text-[#55606e]">
+            <p className="max-w-[54ch] text-base leading-relaxed text-[#394E67]">
               Matrix Station ไม่ได้ขายปลีกให้คนทั่วไปโดยตรง
               แต่สร้างโครงสร้างพื้นฐานซอฟต์แวร์ให้คลินิก โครงการที่อยู่อาศัย
               และคู่ค้าธุรกิจนำไปให้บริการในชื่อแบรนด์ของตัวเอง
@@ -115,7 +115,7 @@ export function BusinessSolutions() {
                   <h3 className="text-lg font-semibold text-[#0C1A2F]">
                     {card.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#55606e]">
+                  <p className="mt-2 text-sm leading-relaxed text-[#394E67]">
                     {card.summary}
                   </p>
                   <ul className="mt-4 space-y-2 border-t border-[#E3E8EE] pt-4 text-sm text-[#0C1A2F]">
