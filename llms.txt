@@ -4,6 +4,12 @@
 
 Status: all platforms are under development. Wendy AI is at prototype stage, and the clinic LINE Mini App is a static demo only. Actual delivery scope and system integrations are defined in each project contract.
 
+## สถานะแพลตฟอร์ม
+
+- LabMatrix 360°: ระบบบริหารบริการตรวจสุขภาพในชื่อคลินิก กำลังพัฒนา
+- HealthLiving 360°: ระบบจัดบริการสุขภาพให้ลูกบ้านในโครงการที่อยู่อาศัย กำลังพัฒนา
+- Wendy AI: ต้นแบบระบบช่วยจับคู่ผู้ซื้อ ผู้ขาย และผู้ให้บริการทางธุรกิจ
+
 ## Website
 
 - [Matrix Station homepage](https://matrixstationth.com/): overview of the three platforms, design principles, project status and partnership contact (Thai language, single-page site)
@@ -20,7 +26,7 @@ Status: all platforms are under development. Wendy AI is at prototype stage, and
 - Residential property developers (houses and condominiums)
 - Businesses looking for B2B partners
 
-## Design principles
+## Proposed design principles (not a claim of operational compliance)
 
 - White label: screens, logo and documents appear under the clinic's or project's brand.
 - Separate data space per customer, with role-based access control.
