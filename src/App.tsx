@@ -1,12 +1,27 @@
+import { lazy, Suspense } from "react"
 import { MotionConfig } from "motion/react"
 import { Toaster } from "sonner"
 import { Navbar } from "@/components/Navbar"
 import { HeroStage } from "@/components/HeroStage"
 import { BentoSolutions } from "@/components/BentoSolutions"
-import { StatsBand } from "@/components/StatsBand"
-import { BusinessSolutions } from "@/components/BusinessSolutions"
-import { ArchitectureDarkBand } from "@/components/ArchitectureDarkBand"
-import { PreFooterContact } from "@/components/PreFooterContact"
+
+// Below-the-fold sections are code-split so the first screen ships less JavaScript
+// (smaller initial bundle -> faster parse/LCP). Fallbacks keep anchor ids (#contact,
+// #architecture) and reserve height so in-page links and layout stay stable.
+const StatsBand = lazy(() => import("@/components/StatsBand").then((m) => ({ default: m.StatsBand })))
+const BusinessSolutions = lazy(() =>
+  import("@/components/BusinessSolutions").then((m) => ({ default: m.BusinessSolutions }))
+)
+const ArchitectureDarkBand = lazy(() =>
+  import("@/components/ArchitectureDarkBand").then((m) => ({ default: m.ArchitectureDarkBand }))
+)
+const PreFooterContact = lazy(() =>
+  import("@/components/PreFooterContact").then((m) => ({ default: m.PreFooterContact }))
+)
+
+function SectionFallback({ id }: { id?: string }) {
+  return <section id={id} aria-busy="true" className="min-h-[60vh]" />
+}
 
 export function App() {
   return (
@@ -24,10 +39,18 @@ export function App() {
         <main id="main-content">
           <HeroStage />
           <BentoSolutions />
-          <StatsBand />
-          <BusinessSolutions />
-          <ArchitectureDarkBand />
-          <PreFooterContact />
+          <Suspense fallback={<SectionFallback />}>
+            <StatsBand />
+          </Suspense>
+          <Suspense fallback={<SectionFallback />}>
+            <BusinessSolutions />
+          </Suspense>
+          <Suspense fallback={<SectionFallback id="architecture" />}>
+            <ArchitectureDarkBand />
+          </Suspense>
+          <Suspense fallback={<SectionFallback id="contact" />}>
+            <PreFooterContact />
+          </Suspense>
         </main>
 
         <Toaster position="bottom-right" richColors />
